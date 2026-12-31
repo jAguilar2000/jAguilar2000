@@ -1,12 +1,12 @@
-## 🛠️ Tecnologías
+## 🛠️ Technology
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Backend+con+ASP.NET+Core;Interfaces+con+React+y+TypeScript;Datos+con+SQL+Server+y+Power+BI" alt="Backend con ASP.NET Core, interfaces con React y TypeScript, datos con SQL Server y Power BI">
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Backend+with+ASP.NET+Core;Interfaces+with+React+and+TypeScript;Data+with+SQL+Server+and+Power+BI" alt="Backend with ASP.NET Core, Interfaces with React and TypeScript, Data with SQL Server and Power BI">
 
 <table>
   <tr>
-    <td align="center" width="200"><b>⚙️ Backend</b><br><sub>APIs y lógica de negocio</sub></td>
+    <td align="center" width="200"><b>⚙️ Backend</b><br><sub>APIs and business logic</sub></td>
     <td width="600">
       <img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs" alt="C#, .NET y Node.js"><br><br>
       <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square" alt="ASP.NET Core">
@@ -15,7 +15,7 @@
     </td>
   </tr>
   <tr>
-    <td align="center" width="200"><b>🎨 Frontend</b><br><sub>Interfaces web</sub></td>
+    <td align="center" width="200"><b>🎨 Frontend</b><br><sub>Web interfaces</sub></td>
     <td width="600">
       <img src="https://skillicons.dev/icons?i=react,ts,js,jquery,html,css,bootstrap" alt="React, TypeScript, JavaScript, jQuery, HTML, CSS y Bootstrap"><br><br>
       <img src="https://img.shields.io/badge/DevExtreme-C2410C?style=flat-square" alt="DevExtreme">
@@ -24,7 +24,7 @@
     </td>
   </tr>
   <tr>
-    <td align="center" width="200"><b>🗄️ Datos</b><br><sub>Bases de datos y reportes</sub></td>
+    <td align="center" width="200"><b>🗄️ Data</b><br><sub>Databases and reports</sub></td>
     <td width="600">
       <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite" alt="MySQL, PostgreSQL y SQLite"><br><br>
       <img src="https://img.shields.io/badge/SQL_Server-B91C1C?style=flat-square" alt="SQL Server">
@@ -33,7 +33,7 @@
     </td>
   </tr>
   <tr>
-    <td align="center" width="200"><b>🚀 Infraestructura</b><br><sub>Despliegue y servidores</sub></td>
+    <td align="center" width="200"><b>🚀 Infrastructure</b><br><sub>Deployment and servers</sub></td>
     <td width="600">
       <img src="https://skillicons.dev/icons?i=docker,linux" alt="Docker y Linux"><br><br>
       <img src="https://img.shields.io/badge/IIS-1D4ED8?style=flat-square" alt="IIS">
