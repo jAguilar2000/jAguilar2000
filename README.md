@@ -1,16 +1,46 @@
-## 💻 Lenguajes de programación
+## 🛠️ Tecnologías
 
-<table align="center">
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Backend+con+ASP.NET+Core;Interfaces+con+React+y+TypeScript;Datos+con+SQL+Server+y+Power+BI" alt="Backend con ASP.NET Core, interfaces con React y TypeScript, datos con SQL Server y Power BI">
+
+<table>
   <tr>
-    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=cs" width="48" alt="C#"><br><b>C#</b></td>
-    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=js" width="48" alt="JavaScript"><br><b>JavaScript</b></td>
-    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=ts" width="48" alt="TypeScript"><br><b>TypeScript</b></td>
-    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=py" width="48" alt="Python"><br><b>Python</b></td>
+    <td align="center" width="200"><b>⚙️ Backend</b><br><sub>APIs y lógica de negocio</sub></td>
+    <td width="600">
+      <img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs" alt="C#, .NET y Node.js"><br><br>
+      <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square" alt="ASP.NET Core">
+      <img src="https://img.shields.io/badge/Entity_Framework-6D28D9?style=flat-square" alt="Entity Framework">
+      <img src="https://img.shields.io/badge/REST_APIs-0F766E?style=flat-square" alt="REST APIs">
+    </td>
   </tr>
   <tr>
-    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=php" width="48" alt="PHP"><br><b>PHP</b></td>
-    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=java" width="48" alt="Java"><br><b>Java</b></td>
-    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=cpp" width="48" alt="C++"><br><b>C++</b></td>
-    <td align="center" width="100"><img src="https://img.shields.io/badge/SQL-2563EB?style=flat-square" height="48" alt="SQL"><br><b>SQL</b></td>
+    <td align="center" width="200"><b>🎨 Frontend</b><br><sub>Interfaces web</sub></td>
+    <td width="600">
+      <img src="https://skillicons.dev/icons?i=react,ts,js,jquery,html,css,bootstrap" alt="React, TypeScript, JavaScript, jQuery, HTML, CSS y Bootstrap"><br><br>
+      <img src="https://img.shields.io/badge/DevExtreme-C2410C?style=flat-square" alt="DevExtreme">
+      <img src="https://img.shields.io/badge/Material_UI-0369A1?style=flat-square" alt="Material UI">
+      <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square" alt="Redux Toolkit">
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="200"><b>🗄️ Datos</b><br><sub>Bases de datos y reportes</sub></td>
+    <td width="600">
+      <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite" alt="MySQL, PostgreSQL y SQLite"><br><br>
+      <img src="https://img.shields.io/badge/SQL_Server-B91C1C?style=flat-square" alt="SQL Server">
+      <img src="https://img.shields.io/badge/SAP_HANA-0062A3?style=flat-square" alt="SAP HANA">
+      <img src="https://img.shields.io/badge/Power_BI-A16207?style=flat-square" alt="Power BI">
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="200"><b>🚀 Infraestructura</b><br><sub>Despliegue y servidores</sub></td>
+    <td width="600">
+      <img src="https://skillicons.dev/icons?i=docker,linux" alt="Docker y Linux"><br><br>
+      <img src="https://img.shields.io/badge/IIS-1D4ED8?style=flat-square" alt="IIS">
+      <img src="https://img.shields.io/badge/Windows_Server-0369A1?style=flat-square" alt="Windows Server">
+      <img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square" alt="Azure DevOps">
+    </td>
   </tr>
 </table>
+
+</div>
